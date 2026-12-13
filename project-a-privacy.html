@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — EOSP Inventory Metadata</title>
+</head>
+<body>
+<main>
+<h1>Privacy Policy — EOSP Inventory Metadata</h1>
+<p>Last updated: 13 December 2026</p>
+<p>EOSP Inventory Metadata (Project A) is a private, owner-operated inventory and continuity tool for the European Offline Survival Platform (EOSP). It is not offered to public users.</p>
+<h2>Google data accessed and purposes</h2>
+<p>The application uses Google OAuth 2.0. Its monitoring workflow requests <code>drive.metadata.readonly</code> to read information about authorized Drive files and folders, including names, identifiers, folder relationships, types, sizes, timestamps, version information, provider-reported checksums and permission metadata where available. Account information is checked to verify the identity used for authorization. The information is used to maintain inventory records, detect changes, verify references and support recovery planning. The metadata scope does not authorize file-content downloads, editing or deletion.</p>
+<p>The existing OAuth project also declares <code>drive.file</code>. Earlier supervised inventory workflows use per-file authorization for explicitly selected operational register documents, including reading inventory records and authorized register updates. This scope can permit reading, creating, editing and deleting files available to the application; it is not the scope used by the metadata-only monitoring workflow. No unrestricted source-file content access is requested.</p>
+<h2>Storage and security</h2>
+<p>Inventory records, reference indexes, observation receipts and operational logs are kept in the owner-controlled local environment and, where authorized, in private EOSP storage. Protected metadata representations are designed to minimize exposure of source identifiers and names. Recovery capsules are encrypted before cloud upload. Recovery passphrases are kept separately, and Google authentication credentials are excluded from these capsules. The production design requires encrypted local renewable credentials, verified account identities, scoped operations and secret-free security logging. Unattended operation is still being qualified. Encryption does not eliminate the risks of a compromised or privileged local process.</p>
+<h2>Sharing and limited use</h2>
+<p>Google user data is used for the stated inventory and continuity functions. It is not sold or used for advertising. Owner-authorized operational records may be maintained in private EOSP storage; protected records and credentials are not published or automatically disclosed to external AI systems. Any separate access to authorized development references must comply with applicable Google policies and the owner's access controls. Google Workspace API data is not used to develop, improve or train generalized, non-personalized AI or machine learning models. The application's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Retention, deletion and revocation</h2>
+<p>Inventory history and encrypted recovery generations are retained for continuity, integrity and recovery purposes under the owner's control. No fixed automatic deletion period has been established. The owner can request review or deletion of local records and recovery copies through the contact below, subject to necessary preservation obligations; removing OAuth access does not automatically erase existing stored records. Access can be revoked in Google Account settings. Local credentials can also be removed by the owner.</p>
+<h2>Separate backup operations</h2>
+<p>Automatic encrypted recovery backup upload and readback are planned as separately authorized operations. The monitoring workflow will remain metadata-only; the intended backup process will transfer only encrypted recovery packages to the designated private storage destination. Source-content preservation is a separate operation and is not authorized by the monitoring scope.</p>
+<h2>Contact</h2>
+<p>For privacy inquiries, data access or deletion requests: <a href="mailto:eosp.secure.storage@gmail.com">eosp.secure.storage@gmail.com</a>.</p>
+<p><a href="project-a.html">Return to application homepage</a></p>
+</main>
+</body>
+</html>
